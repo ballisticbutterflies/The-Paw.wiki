@@ -1,4 +1,4 @@
-Welcome to the Pawspective wiki!
+# Feature List
 
 ## Businesses
 *  Users should be able to view all businesses.
