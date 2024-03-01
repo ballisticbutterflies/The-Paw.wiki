@@ -1,1 +1,1 @@
-![image](https://github.com/traceybee23/Pawspective/assets/129795744/5d8f993b-f6ba-49cf-b98d-8c76793e770a)
+![Group Project](https://github.com/traceybee23/Pawspective/assets/129795744/5bf90b82-bea9-43eb-a903-7eee943e1876)
