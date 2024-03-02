@@ -17,7 +17,7 @@
 
 ## Images
 *  Users should be able to view all images on an associated business.
-*  Users should be able to add an image to either their business or a business they have visited.
+*  Users should be able to add an image to either their business or a business they have reviewed.
 *  Users should be able to remove their images from a business.
 
 ## Bonus: Google Maps API
