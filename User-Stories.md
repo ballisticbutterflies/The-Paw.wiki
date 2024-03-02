@@ -67,14 +67,14 @@
 ***
 ## Reviews
 ### Users should be able to view all reviews on a business
-    * As a user whether I am logged in or not and when I navigate to a specific business page, I want to see all reviews for a business listed in order by most recently to least recently posted and those review components should contain the following items : 
-      * Name of author
-      * Location of author (?)
-      * Stars (Paws)
-      * Review date
-      * Review Text
-      * review images
-      * (??????) helpful, thanks, love this, oh no)
+* As a user whether I am logged in or not and when I navigate to a specific business page, I want to see all reviews for a business listed in order by most recently to least recently posted and those review components should contain the following items : 
+  * Name of author
+  * Location of author (?)
+  * Stars (Paws)
+  * Review date
+  * Review Text
+  * review images
+  * (??????) helpful, thanks, love this, oh no)
 
 ### Users should be write reviews for businesses:
 * As a user, regardless of if I am signed in or not there should be a "Write a Review" button on a business page just below the photo header for the business and when I click on it I want to be redirected to a page with a form
