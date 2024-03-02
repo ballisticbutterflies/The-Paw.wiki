@@ -8,3 +8,5 @@ Categories: Vets(exotic, emergency, equine, large animal, General clinic, specia
 Google maps API Notes: 
 Use google maps geocoding api on business creation to get longitude and latitude.
 When populating map and map location on website, pull longitude and latitude from db, and if null, then do not add to map
+
+Add reviewId to images table so that we have a cascading effect when a review is deleted.
