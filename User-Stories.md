@@ -12,19 +12,21 @@
     * I should view an icon representing my profile where I can access my profile to edit
     * and there should be a notification icon (?)
 
+***
+
 ## Businesses
-### Users should be able to view all businesses:
-* As a user, from the home page 
-  *  regardless of if I am signed in or not, I should ,,,
-     * be met by a header containing the website logo, a search bar, a drop down for businesses as user to use, and a write a review button
-     * see a carousel of images at the top of the page that would redirect to a search results page with that search query response
-     * see a selection of cards of recent activity of reviews and added photos in the second section of the page 
-     * see a selection of cards of categories with icons representing those cards
-     * see a footer with additional information about the website at the bottom (a fun way for us to plug our linked ins and gh)
-  * if I am not signed in, there are login and sign up buttons available that will open modals
-  * if I am signed in, 
-    * I should view an icon representing my profile where I can access my profile to edit
-    * and there should be a notification icon (?)
+### Users should be able to view a business:
+* As a user, when I select a business page I want to be redirected to that page and view 
+  * within the photoheader:
+    * Business Name
+      * Stars (Avg) and number of reviews
+      * if Price, view price category
+      * subcategory tags
+      * Hours of business operation for current day of week
+      * See all Photos button that if I click on it, a modal is opened with all photos shown in a card format where there is an add photos button (?????????????????)
+    * within the main body there will be a "Write a Review button", an "Add Photo Button", a Share Button (????) that opens a modal, and below these there will be a description labelled About the Business, and below the description there will be a location and hours component separated out by day of the week, an amenities section (?????) for business tags, and then reviews will be sorted chronologically
+    * within the right side body there will be a link to the website, the phone number, and Address. This will stick as the user scrolls down the page (js sticky) (the contents will depend on what is available)
+
 
 ### Users if signed in should be able to add a business:
 * As a user, if I am signed in there should be a Dropdown in the header labeled "For Businesses" and if I click on the  "Add Business" button I want to be 
@@ -41,6 +43,9 @@
        * Category: Dropdown
        * Price: Dropdown, Optional
        * Hours: 
+         * Checkboxes for each day
+         * if checkbox selected
+           * open and close time fields for that day
        * Business Email: Optional?
        * Website: Optional
        * Phone Number: Optional
