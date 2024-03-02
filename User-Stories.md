@@ -63,4 +63,43 @@
        * when I click submit, I want my form to submit as well as redirect me to my new updated business
      * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the business
 
-    
+   
+***
+## Reviews
+### Users should be able to view all reviews on a business
+    * As a user whether I am logged in or not and when I navigate to a specific business page, I want to see all reviews for a business listed in order by most recently to least recently posted and those review components should contain the following items : 
+      * Name of author
+      * Location of author (?)
+      * Stars (Paws)
+      * Review date
+      * Review Text
+      * review images
+      * (??????) helpful, thanks, love this, oh no)
+
+### Users should be write reviews for businesses:
+* As a user, regardless of if I am signed in or not there should be a "Write a Review" button on a business page just below the photo header for the business and when I click on it I want to be redirected to a page with a form
+  * this form will contain the following fields
+    * Stars (Paws) 
+    * Review Text
+    * Attach photos (only if logged in) (????????????)
+    * Submit Field labelled Post Review 
+     * and if I click on "Post Review" 
+        * and if I  am not signed in I want to be prompted with Log In modal before my review can be posted
+        * and I am signed in I want my review to post and then to be redirected to the business page at the anchor point for my review (look into how to use anchors to jump to specific point on page, utilize review id)
+ 
+
+### Users should be able to edit and delete their own reviews:
+* As a user, if I am signed in  there should be a profile button dropdown and when I click on the About Me option, I want to be redirected to my profile page where I can view my public profile and when I click on "My Reviews" I should be 
+  * redirected to a page listing all my reviews with buttons Edit and Delete for each review
+     * and if I click on Edit I want to be redirected to a Edit Review page with a form "Update Review"
+       * and I want to see the following fields
+         * Stars (Paws) 
+         * Review Text
+         * Edit photos (????????????)
+         * Submit Field labelled Update Review 
+       * when I click Cancel, all fields will clear
+       * when I click submit, I want my form to submit as well as redirect me to my newly updated review on the business page
+     * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the review (subheader explaining this will delete images as well)
+
+
+
