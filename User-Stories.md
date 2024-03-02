@@ -151,18 +151,11 @@
 
  
 
-### Users should be able to edit and delete their own reviews:
-* As a user, if I am signed in  there should be a profile button dropdown and when I click on the About Me option, I want to be redirected to my profile page where I can view my public profile and when I click on "My Reviews" I should be 
-  * redirected to a page listing all my reviews with buttons Edit and Delete for each review
-     * and if I click on Edit I want to be redirected to a Edit Review page with a form "Update Review"
-       * and I want to see the following fields
-         * Stars (Paws) 
-         * Review Text
-         * Edit photos (????????????)
-         * Submit Field labelled Update Review 
-       * when I click Cancel, all fields will clear
-       * when I click submit, I want my form to submit as well as redirect me to my newly updated review on the business page
-     * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the review (subheader explaining this will delete images as well)
+### Users should be able to delete their own uploaded images:
+* As a user, if I am signed in there should be a profile button dropdown and when I click on the About Me option, I want to be redirected to my profile page where I can view my public profile and when I click on "My Photos" I should see
+  * redirect to a page like the All Images page listing all my photos with a button to Delete each photo
+     * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the photo
+     * and then the modal will close upon deletion
 
 
 
