@@ -12,6 +12,27 @@
     * I should view an icon representing my profile where I can access my profile to edit
     * and there should be a notification icon (?)
 
+### User Actions - Not Logged In
+* As a user who is not signed in and on any page of the website I want to see two buttons in the header from the home page 
+  * I want the Log In Button in the header to open a Log in Modal with a field for email and a field for password
+    * At the bottom of the login modal there should be footer text reading "New to Pawspective? Sign Up" with the text sign up being a link that will change the modal out for the sign up modal
+  * I want the Sign Up Button in the header to open a Sign Up Modal with fields for First Name, Last Name, email, password, Zip Code (use usps api to get city and state from zip) and an optional field for Birthday
+    * At the bottom of the signup modal there should be footer text reading "Already a user? Log in" with the text Log in being a link that will change the modal out for the log in modal
+      * When a user signs up the modal should switch out to a modal Welcoming the user  and asking them to personalize their account, with options to Upload a Photo for their Profile, add a phone number. There should be a Save and Continue button as well as a skip button
+        * when a user selects upload a photo a small image upload modal opens
+        * When a user clicks save and continue or skip they are redirected back to the index page.
+
+
+### User Actions - Logged in
+* As a user, from any page on the site, I should be able to click my profile picture in the upper right corner of the header and from that dropdown, either select About Me, or Log Out. 
+  * If I select About Me, I should be redirected a page with my profile picture, name (last name initial), location, # of friends, # of views, # of pictures. 
+    * Under the profile overview, there should be a link to "Reviews"
+      * Clicking "Reviews" will redirect me to a feed of my reviews in chronological order with two buttons in the review card, Edit and Delete
+    * Under the profile overview, there should be a link to "Photos"
+      * Clicking "Photos" will redirect me to a page like the All Images page listing all my photos with a button to Delete each photo
+    * The right side will work as a personal activity feed with a list of reviews and added photo events (sort by created At) (use js helper functions in react to format cards). 
+  * If I select Log Out My current user sessions will be closed and I will be redirected to the index page.
+
 ***
 
 ## Businesses
