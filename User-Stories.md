@@ -89,6 +89,7 @@
 * As a user whether I am logged in or not and when I navigate to a specific business page, I want to see all reviews for a business listed in order by most recently to least recently posted and those review components should contain the following items : 
   * Name of author
   * Location of author (?)
+  * Profile picture of author
   * Stars (Paws)
   * Review date
   * Review Text
@@ -173,5 +174,16 @@
 * As a user, if I am on a business page I should be able to see
   * a small Google Maps map with the waypoint for the business to the left of the business hours
      * within this section, the address will be under the map
+     * (stretch) and there will be a Get Directions Button for a user to click on that will redirect them to Google Maps and the url will be formatted like this https://www.google.com/maps/dir//1000+University+Town+Centre+Dr,+Morgantown,+WV+26501/ with spaces in the address replaced with + signs 
+
+
+## Bonus : Friends
+### Users should be able to see public profiles of other Users
+* As a user, if I am logged in, I should be able to select About Me from my Profile Dropdown
+  * at my About Me page I should see an option to open a list of friends in cards where there would be a name, number of reviews, location, profile picture and a button to delete friend
+    * when clicking anywhere but the delete button on a friends card I would want to be redirected to a list of that friend's reviews and images (think activity feed but filtered)
+      * On this public profile if I was actively a friend there would be a button to Delete Friend (or a disabled button to notify the user that they are currently friends)
+      * On this public profile if I was not a friend of that user, there would be a button to Add Friend
+    * when clicking on the Delete Button a modal will popup to confirm the delete
      * (stretch) and there will be a Get Directions Button for a user to click on that will redirect them to Google Maps and the url will be formatted like this https://www.google.com/maps/dir//1000+University+Town+Centre+Dr,+Morgantown,+WV+26501/ with spaces in the address replaced with + signs 
 
