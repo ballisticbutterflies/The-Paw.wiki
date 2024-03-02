@@ -121,4 +121,15 @@
      * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the review (subheader explaining this will delete images as well)
 
 
+***
+## Search and Filter
+### Users should be able to search by name, category, and filter by price
+* As a user I want to be able to type in a search bar or to select categories to find matching businesses,  
+  * and from this search results page I want to be able to filter by Price, Category, Sub category (only if category selected and applicable)  in the left sidebar and the page will refresh with appropriate filters
+  * and in the main body of the results, I want to see individual business cards that contain: 
+    * a picture, the name, average stars, number of reviews, tags, and a most recent review and when I click anywhere in the card I want to be redirected to the business page. 
+      * and ???????????? if tags are present on business, then when I click on a tag I want my page of results to update filtering by that subcategory tag
+  * in the main body, there will be a default of at most 10 cards, at which point there will be page navigation buttons
+
+
 
