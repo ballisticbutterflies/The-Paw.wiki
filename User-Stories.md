@@ -132,4 +132,37 @@
   * in the main body, there will be a default of at most 10 cards, at which point there will be page navigation buttons
 
 
+***
+## Images
+### Users should be able to view all images on a business
+* As a user whether I am logged in or not and when I navigate to a specific business page and when I click on "See All Photos" within the Photo Header, I want a modal to popup with all images for a business in order by most recently added to least recently
+
+### Users should be able to add images for businesses:
+* As a user, 
+  * regardless of if I am signed in or not there should be a "Add photos" button on a business's photo modal at the top right corner
+    * and when clicked this button will redirect me to a page where 
+      * there is a header with the business name, with a add photos header as well
+      * Under this header there is a link to view all photos
+      * I can browse the files on my current device and add an image. (!!!!!!!!!Will have to look into how we will upload images from current device.)
+      * If at least one image is added to the upload queue, then a thumbnail with that image will appear, including a delete symbol within the thumbnail for me to remove the image if I choose to
+      * If I wish to add more the browse button is down in the lower left corner and the Upload button is in the bottom right
+        * If I am not logged in a login modal will populate
+        * If I am logged in, it will redirect me back to the photos page of the business after adding photos
+
+ 
+
+### Users should be able to edit and delete their own reviews:
+* As a user, if I am signed in  there should be a profile button dropdown and when I click on the About Me option, I want to be redirected to my profile page where I can view my public profile and when I click on "My Reviews" I should be 
+  * redirected to a page listing all my reviews with buttons Edit and Delete for each review
+     * and if I click on Edit I want to be redirected to a Edit Review page with a form "Update Review"
+       * and I want to see the following fields
+         * Stars (Paws) 
+         * Review Text
+         * Edit photos (????????????)
+         * Submit Field labelled Update Review 
+       * when I click Cancel, all fields will clear
+       * when I click submit, I want my form to submit as well as redirect me to my newly updated review on the business page
+     * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the review (subheader explaining this will delete images as well)
+
+
 
