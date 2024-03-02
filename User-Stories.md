@@ -149,6 +149,16 @@
         * If I am not logged in a login modal will populate
         * If I am logged in, it will redirect me back to the photos page of the business after adding photos
 
+
+### Users should be able to add images to reviews:
+* As a user, 
+  * if I am signed in and writing a review or editing a review
+      * the edit/create review page would have an button "Attach Photos" below the review text 
+      * and upon clicking this button I can browse the files on my current device and add an image. (!!!!!!!!!Will have to look into how we will upload images from current device.)
+      * If at least one image is added to the upload queue, then a thumbnail with that image will appear, including a delete symbol within the thumbnail for me to remove the image if I choose to (this small trash can delete icon will not trigger a modal to open for confirmation)
+      * If I wish to add more the browse button is down in the lower left corner and the Upload button is in the bottom right
+      * If I am logged in, it will redirect me back to the business page at the anchor point for my review (look into how to use anchors to jump to specific point on page, utilize review id)
+
  
 
 ### Users should be able to delete their own uploaded images:
@@ -157,5 +167,11 @@
      * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the photo
      * and then the modal will close upon deletion
 
-
+***
+## Bonus : Google Maps
+### Users should be able to see business locations on Google Maps.
+* As a user, if I am on a business page I should be able to see
+  * a small Google Maps map with the waypoint for the business to the left of the business hours
+     * within this section, the address will be under the map
+     * (stretch) and there will be a Get Directions Button for a user to click on that will redirect them to Google Maps and the url will be formatted like this https://www.google.com/maps/dir//1000+University+Town+Centre+Dr,+Morgantown,+WV+26501/ with spaces in the address replaced with + signs 
 
