@@ -1,5 +1,5 @@
 # User Stories
-Any stretch goals are italicized. Any features that need more research are bolded.
+_Any stretch goals are italicized_. **Any features that need more research are bolded.**
 
 
 
