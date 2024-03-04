@@ -1,21 +1,27 @@
+# User Stories
+Any stretch goals are italicized. Any features that need more research are bolded.
+
+
+
 ## Basic Functionality (User Auth, Index etc)
 ### Index Page
-* As a user, from the home page 
-  *  regardless of if I am signed in or not, I should ,,,
-     * be met by a header containing the website logo, a search bar, a drop down for businesses as user to use, and a write a review button
-     * see a carousel of images at the top of the page that would redirect to a search results page with that search query response
+* As a user, from the home page ('/')
+  *  regardless of if I am signed in or not, I want to
+     * be met by a header containing the website logo, a search bar, a drop down for businesses as user to use, and a write a review button in the header 
+     * see a carousel of images at the top of the page with button with a search icon that would redirect to a search results page with that search query response (ie Exotic Veterinarian, House Sitting, utilize subcategory tags here)  as the first portion of the page divided horizontally
      * see a selection of cards of recent activity of reviews and added photos in the second section of the page 
-     * see a selection of cards of categories with icons representing those cards
+     * see a selection of cards of categories with icons representing those cards in the third section of the page
      * see a footer with additional information about the website at the bottom (a fun way for us to plug our linked ins and gh)
   * if I am not signed in, there are login and sign up buttons available that will open modals
   * if I am signed in, 
     * I should view an icon representing my profile where I can access my profile to edit
-    * and there should be a notification icon (?)
+    * _and there should be a notification icon_
 
 ### User Actions - Not Logged In
-* As a user who is not signed in and on any page of the website I want to see two buttons in the header from the home page 
+* As a user who is not signed in and on any page of the website I want to see two buttons in the header from the home page...
   * I want the Log In Button in the header to open a Log in Modal with a field for email and a field for password
-    * At the bottom of the login modal there should be footer text reading "New to Pawspective? Sign Up" with the text sign up being a link that will change the modal out for the sign up modal
+    * Under the log in fields there should be a "Log In" button
+    * Beneath the "Log In" button there should be footer text reading "New to Pawspective? Sign Up" with the text sign up being a link that will change the modal out for the sign up modal
   * I want the Sign Up Button in the header to open a Sign Up Modal with fields for First Name, Last Name, email, password, Zip Code (use usps api to get city and state from zip) and an optional field for Birthday
     * At the bottom of the signup modal there should be footer text reading "Already a user? Log in" with the text Log in being a link that will change the modal out for the log in modal
       * When a user signs up the modal should switch out to a modal Welcoming the user  and asking them to personalize their account, with options to Upload a Photo for their Profile, add a phone number. There should be a Save and Continue button as well as a skip button
