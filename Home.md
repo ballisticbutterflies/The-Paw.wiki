@@ -1,1 +1,1 @@
-Welcome to the Pawspective wiki!
+Welcome to the The Paw wiki!
