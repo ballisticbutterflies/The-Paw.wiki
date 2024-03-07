@@ -51,14 +51,25 @@ _Any stretch goals are italicized_. **Any features that need more research are b
       * subcategory tags
       * Hours of business operation for current day of week
       * See all Photos button that if I click on it, a modal is opened with all photos shown in a card format where there is an add photos button (?????????????????)
-    * within the main body there will be:
+    * within the main body on the left, there will be:
       * "Write a Review" button, an "Add Photo' Button, a "Share" Button (????)
       * "About the Business" with the business description
       * "Location & Hours":
         * Snapshot of the map with address and get directions button
         * Hours separated by day of the week
-description there will be a location and hours component separated out by day of the week, an amenities section (?????) for business tags, and then reviews will be sorted chronologically
-    * within the right side body there will be a link to the website, the phone number, and Address. This will stick as the user scrolls down the page (js sticky) (the contents will depend on what is available)
+      * "Amenities and More" or "Services Offered" section
+      * "Reviews" with reviews sorted chronologically, with review having:
+        * Photo of the reviewer
+        * First and last name
+        * City, state
+        * # of friends (??????), # of reviews posted, # of photos uploaded
+        * Stars (paws) given, date of review
+        * Review
+        * Images (if uploaded)
+    * within the right side body (this will stick as the user scrolls down the page (js sticky), there will be:
+        * Link to website
+        * Phone number
+        * Get directions with address
 
 
 ### Users if signed in should be able to add a business:
