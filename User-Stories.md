@@ -77,8 +77,6 @@ _Any stretch goals are italicized_. **Any features that need more research are b
   * City
   * State
   * Zip/Postal Code
-  * Latitude
-  * Longitude
   * Description
   * Category: Dropdown
   * Price: Dropdown, Optional
@@ -103,8 +101,6 @@ _Any stretch goals are italicized_. **Any features that need more research are b
   * City
   * State
   * Zip/Postal Code
-  * Latitude
-  * Longitude
   * Description
   * Category: Dropdown
   * Price: Dropdown, Optional
