@@ -62,7 +62,7 @@ _Any stretch goals are italicized_. **Any features that need more research are b
         * Photo of the reviewer
         * First and last name
         * City, state
-        * # of friends (??????), # of reviews posted, # of photos uploaded
+        * Number of friends (??????), number of reviews posted, number of photos uploaded
         * Stars (paws) given, date of review
         * Review
         * Images (if uploaded)
