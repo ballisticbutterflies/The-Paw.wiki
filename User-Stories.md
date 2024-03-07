@@ -72,12 +72,12 @@ _Any stretch goals are italicized_. **Any features that need more research are b
 
 ### Users if signed in should be able to add a business:
 * As a user, if I am signed in, there should be an "Add a Business" link in the "For Business" dropdown, which will redirect to the Add a Business form with the following fields:
-  * Name
-  * Address
+  * Business Name
+  * Business Address
   * City
   * State
   * Zip/Postal Code
-  * Latitude:
+  * Latitude
   * Longitude
   * Description
   * Category: Dropdown
@@ -87,7 +87,7 @@ _Any stretch goals are italicized_. **Any features that need more research are b
       * If the checkbox is selected, open and close time fields are enabled for that day
   * Business Email: Optional?
   * Website: Optional
-  * Phone Number: Optional
+  * Business Phone Number: Optional
   * Main Image: At least one necessary
   * Submit Button labeled Add Business
     * When I click submit, I want my form to submit as well as redirect me to my new business
@@ -103,7 +103,7 @@ _Any stretch goals are italicized_. **Any features that need more research are b
   * City
   * State
   * Zip/Postal Code
-  * Latitude:
+  * Latitude
   * Longitude
   * Description
   * Category: Dropdown
