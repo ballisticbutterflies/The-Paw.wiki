@@ -1,7 +1,7 @@
 # User Stories
 _Any stretch goals are italicized_. **Any features that need more research are bolded.**
 
-## Basic Functionality (User Auth, Index etc)
+## Basic Functionality (User Auth, Index, etc)
 ### Index Page
 * As a user, from the home page ('/')
   * Regardless if I am signed in or not, I want to:
@@ -16,7 +16,7 @@ _Any stretch goals are italicized_. **Any features that need more research are b
     * _and there should be a notification icon_
 
 ### User Actions - Not Logged In
-* As a user who is not signed in and on any page of the website I want to see two buttons in the header from the home page...
+* As a user who is not signed in and on any page of the website, I want to see two buttons in the header from the home page...
   * I want the Log In Button in the header to open a Log in Modal with a field for email and a field for password
     * Under the log in fields there should be a "Log In" button
     * Beneath the "Log In" button there should be footer text reading "New to The Paw? Sign Up" with the text sign up being a link that will change the modal out for the sign up modal
