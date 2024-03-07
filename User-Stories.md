@@ -1,19 +1,17 @@
 # User Stories
 _Any stretch goals are italicized_. **Any features that need more research are bolded.**
 
-
-
 ## Basic Functionality (User Auth, Index etc)
 ### Index Page
 * As a user, from the home page ('/')
-  *  regardless of if I am signed in or not, I want to
-     * be met by a header containing the website logo, a search bar, add a business, and a write a review button in the header 
-     * see a carousel of images at the top of the page with button with a search icon that would redirect to a search results page with that search query response (ie Exotic Veterinarian, House Sitting, utilize subcategory tags here)  as the first portion of the page divided horizontally
-     * see a selection of cards of recent activity of reviews and added photos in the second section of the page 
-     * see a selection of cards of categories with icons representing those cards in the third section of the page
-     * see a footer with additional information about the website at the bottom (a fun way for us to plug our linked ins and gh)
-  * if I am not signed in, there are login and sign up buttons available that will open modals
-  * if I am signed in, 
+  * Regardless if I am signed in or not, I want to:
+    * Be met by a header containing the website logo, a search bar, "For Business", "Write a Review" 
+    * Be met with a carousel of images that has a button with that business' category and a search icon, which would redirect to a search results page with that search query response (e.g., Exotic Veterinarian, House Sitting, utilize subcategory tags here)
+    * See a selection of cards of recent activity of reviews and added photos in the second section of the page 
+    * See a selection of cards of categories with icons representing those cards in the third section of the page
+    * See a footer with additional information about the website at the bottom (a fun way for us to plug our linked ins and gh)
+  * If I am not signed in, there are login and sign up buttons available that will open modals
+  * If I am signed in, 
     * I should view an icon representing my profile where I can access my profile to edit
     * _and there should be a notification icon_
 
