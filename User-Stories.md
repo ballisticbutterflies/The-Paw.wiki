@@ -7,7 +7,7 @@ _Any stretch goals are italicized_. **Any features that need more research are b
 ### Index Page
 * As a user, from the home page ('/')
   *  regardless of if I am signed in or not, I want to
-     * be met by a header containing the website logo, a search bar, a drop down for businesses as user to use, and a write a review button in the header 
+     * be met by a header containing the website logo, a search bar, add a business, and a write a review button in the header 
      * see a carousel of images at the top of the page with button with a search icon that would redirect to a search results page with that search query response (ie Exotic Veterinarian, House Sitting, utilize subcategory tags here)  as the first portion of the page divided horizontally
      * see a selection of cards of recent activity of reviews and added photos in the second section of the page 
      * see a selection of cards of categories with icons representing those cards in the third section of the page
@@ -73,32 +73,30 @@ _Any stretch goals are italicized_. **Any features that need more research are b
 
 
 ### Users if signed in should be able to add a business:
-* As a user, if I am signed in there should be a Dropdown in the header labeled "For Businesses" and if I click on the  "Add Business" button I want to be 
-  *  redirected to Add Business form
-     * that form should contain the following fields
-       * Name: 
-       * Address:
-       * City:
-       * State:
-       * Zip/Postal Code:
-       * Latitude: 
-       * Longitude:
-       * Description:
-       * Category: Dropdown
-       * Price: Dropdown, Optional
-       * Hours: 
-         * Checkboxes for each day
-         * if checkbox selected
-           * open and close time fields for that day
-       * Business Email: Optional?
-       * Website: Optional
-       * Phone Number: Optional
-       * Main Image: At least one necessary
-       * Submit Button labelled Add Business
-       * Cancel Button
-     * when I click Cancel, all fields will clear
-     * when I click submit, I want my form to submit as well as redirect me to my new business
-    
+* As a user, if I am signed in, there should be "Add a Business" link, which will redirect to the Add a Business form with the following fields:
+  * Name: 
+  * Address:
+  * City:
+  * State:
+  * Zip/Postal Code:
+  * Latitude: 
+  * Longitude:
+  * Description:
+  * Category: Dropdown
+  * Price: Dropdown, Optional
+  * Hours: 
+    * Checkboxes for each day
+      * if checkbox selected
+        * open and close time fields for that day
+  * Business Email: Optional?
+  * Website: Optional
+  * Phone Number: Optional
+  * Main Image: At least one necessary
+  * Submit Button labeled Add Business
+    * When I click submit, I want my form to submit as well as redirect me to my new business
+  * Cancel Button
+    * When I click Cancel, all fields will clear
+   
 
 ### Users should be able to edit and delete their own created businesses:
 * As a user, if I am signed in there should be a Dropdown in the header labeled "For Businesses" and if I click on the  "Manage Businesses" button I want to be
