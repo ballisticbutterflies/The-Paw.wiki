@@ -29,7 +29,7 @@ _Any stretch goals are italicized_. **Any features that need more research are b
 
 ### User Actions - Logged in
 * As a user, from any page on the site, I should be able to click my profile picture in the upper right corner of the header and from that dropdown, either select About Me, or Log Out. 
-  * If I select About Me, I should be redirected a page with my profile picture, name (last name initial), location, # of friends, # of views, # of pictures. 
+  * If I select About Me, I should be redirected a page with my profile picture, name (last name initial), location, # of friends, # of reviews, # of photos. 
     * Under the profile overview, there should be a link to "Reviews"
       * Clicking "Reviews" will redirect me to a feed of my reviews in chronological order with two buttons in the review card, Edit and Delete
     * Under the profile overview, there should be a link to "Photos"
