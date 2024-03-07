@@ -21,10 +21,10 @@ _Any stretch goals are italicized_. **Any features that need more research are b
 * As a user who is not signed in and on any page of the website I want to see two buttons in the header from the home page...
   * I want the Log In Button in the header to open a Log in Modal with a field for email and a field for password
     * Under the log in fields there should be a "Log In" button
-    * Beneath the "Log In" button there should be footer text reading "New to Pawspective? Sign Up" with the text sign up being a link that will change the modal out for the sign up modal
+    * Beneath the "Log In" button there should be footer text reading "New to The Paw? Sign Up" with the text sign up being a link that will change the modal out for the sign up modal
   * I want the Sign Up Button in the header to open a Sign Up Modal with fields for First Name, Last Name, email, password, Zip Code (use usps api to get city and state from zip) and an optional field for Birthday
     * At the bottom of the signup modal there should be footer text reading "Already a user? Log in" with the text Log in being a link that will change the modal out for the log in modal
-      * When a user signs up the modal should switch out to a modal Welcoming the user  and asking them to personalize their account, with options to Upload a Photo for their Profile, add a phone number. There should be a Save and Continue button as well as a skip button
+      * When a user signs up the modal should switch out to a modal Welcoming the user and asking them to personalize their account, with options to Upload a Photo for their Profile, add a phone number. There should be a Save and Continue button as well as a skip button
         * when a user selects upload a photo a small image upload modal opens
         * When a user clicks save and continue or skip they are redirected back to the index page.
 
@@ -73,21 +73,20 @@ _Any stretch goals are italicized_. **Any features that need more research are b
 
 
 ### Users if signed in should be able to add a business:
-* As a user, if I am signed in, there should be "Add a Business" link, which will redirect to the Add a Business form with the following fields:
-  * Name: 
-  * Address:
-  * City:
-  * State:
-  * Zip/Postal Code:
-  * Latitude: 
-  * Longitude:
-  * Description:
+* As a user, if I am signed in, there should be an "Add a Business" link in the "For Business" dropdown, which will redirect to the Add a Business form with the following fields:
+  * Name
+  * Address
+  * City
+  * State
+  * Zip/Postal Code
+  * Latitude:
+  * Longitude
+  * Description
   * Category: Dropdown
   * Price: Dropdown, Optional
-  * Hours: 
+  * Hours:
     * Checkboxes for each day
-      * if checkbox selected
-        * open and close time fields for that day
+      * If the checkbox is selected, open and close time fields are enabled for that day
   * Business Email: Optional?
   * Website: Optional
   * Phone Number: Optional
@@ -99,30 +98,30 @@ _Any stretch goals are italicized_. **Any features that need more research are b
    
 
 ### Users should be able to edit and delete their own created businesses:
-* As a user, if I am signed in there should be a Dropdown in the header labeled "For Businesses" and if I click on the  "Manage Businesses" button I want to be
-  *  redirected to a manage businesses page with a card for each business with buttons Edit and Delete
-     * and if I click on Edit I want to be redirected to a Edit Business page with a form "Update Business"
-       * and I want to see the following fields
-         * Name: 
-         * Address:
-         * City:
-         * State:
-         * Zip/Postal Code:
-         * Latitude: 
-         * Longitude:
-         * Description:
-         * Category: Dropdown
-         * Price: Dropdown
-         * Hours: 
-         * Business Email: Optional?
-         * Website: Optional
-         * Phone Number: Optional
-         * Main Image: At least one necessary
-         * Submit Button labeled Update
-         * Cancel Button
-       * when I click Cancel, all fields will clear
-       * when I click submit, I want my form to submit as well as redirect me to my new updated business
-     * and if I click on Delete I want to be prompted with a modal to confirm my deletion of the business
+* As a user, if I am signed in, there should be an "Manage Business" link in the "For Business" dropdown, which will redirect to the Manage Business page with a card for each business with Edit and Delete buttons under each.
+* When I click on Edit, I am redirected to an Edit Business page with a form that says "Update Business" and the following fields:
+  * Name
+  * Address
+  * City
+  * State
+  * Zip/Postal Code
+  * Latitude:
+  * Longitude
+  * Description
+  * Category: Dropdown
+  * Price: Dropdown, Optional
+  * Hours:
+    * Checkboxes for each day
+      * If the checkbox is selected, open and close time fields are enabled for that day
+  * Business Email: Optional?
+  * Website: Optional
+  * Phone Number: Optional
+  * Main Image: At least one necessary
+  * Submit Button labeled Update Business
+    * When I click submit, I want my form to submit as well as redirect me to my updated business
+  * Cancel Button
+    * When I click Cancel, all fields will clear
+* When I click on Delete, I want to be prompted with a modal to confirm my deletion of the business
 
    
 ***
