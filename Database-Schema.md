@@ -1,1 +1,1 @@
-![Group Project](https://github.com/traceybee23/The-Paw/assets/129795744/3fe598b7-38e1-4ab7-a2cb-43f350d061cf)
+![Group Project (1)](https://github.com/ballisticbutterflies/The-Paw/assets/129795744/9555e3c0-54b2-4e26-858b-5ff334387beb)
