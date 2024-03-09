@@ -1,1 +1,1 @@
-![Group Project](https://github.com/ballisticbutterflies/The-Paw/assets/129795744/7fb17ff4-45f7-4f9e-99a6-775068df9ea8)
+![Group Project](https://github.com/ballisticbutterflies/The-Paw/assets/129795744/1514b043-8433-493f-b452-a92b106d2a56)
